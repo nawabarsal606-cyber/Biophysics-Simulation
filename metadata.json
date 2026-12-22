@@ -1,0 +1,6 @@
+{
+  "name": "FoldAtlas",
+  "description": "Unified protein folding deep research studio and quantum-classical biophysical simulation workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
